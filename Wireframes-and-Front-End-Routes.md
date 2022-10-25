@@ -2,19 +2,19 @@
 
 ## Log in Page
 
-![Login page](https://user-images.githubusercontent.com/77218939/197842385-b094ae62-c429-4a72-be69-ca9126448080.PNG)
+![Login page](https://user-images.githubusercontent.com/77218939/197890305-e1074112-768e-417c-a872-f1fc705ad76d.PNG)
 
 ## Sign up Modal
 
-![Sign up modal](https://user-images.githubusercontent.com/77218939/197842510-9a12f0a3-cb14-483f-80b7-e17170e1dc97.PNG)
+![Sign up modal](https://user-images.githubusercontent.com/77218939/197890318-68569136-f0b5-49b1-b7d8-11fde7a2a02b.PNG)
 
 ## All Questions Page
 
-![all questions page](https://user-images.githubusercontent.com/77218939/197842696-c7937004-c632-4f04-8fae-a60f5863a8b4.PNG)
+![all questions page](https://user-images.githubusercontent.com/77218939/197890314-56ba410c-7d73-41df-8234-91df9bd215f4.PNG)
 
 ## Answer page
 
-![answer page](https://user-images.githubusercontent.com/77218939/197842881-fa3d3422-309d-4b5d-8c8a-6558fc0bc710.PNG)
+![answer page](https://user-images.githubusercontent.com/77218939/197890303-ebf37451-33a8-4cb3-a25a-d77cbe1247de.PNG)
 
 
 # Front End Routes
