@@ -17,3 +17,10 @@
 ![answer page](https://user-images.githubusercontent.com/77218939/197842881-fa3d3422-309d-4b5d-8c8a-6558fc0bc710.PNG)
 
 
+# Front End Routes
+
+## Home Page
+
+`Get /`
+
+
