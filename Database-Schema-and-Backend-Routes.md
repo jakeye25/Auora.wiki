@@ -1,4 +1,4 @@
-![Auora DB Schema](https://user-images.githubusercontent.com/77218939/197841915-9c3c9c25-8491-4c40-a83a-b167801c7bf4.png)
+![Auora DB Schema](https://user-images.githubusercontent.com/77218939/197880165-fb646a87-4adb-4b11-8e4e-0b89a6fbc3ce.png)
 
 ## `Users`
 
