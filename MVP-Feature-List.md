@@ -7,7 +7,7 @@
 - Log out user
 
 
-# Ask Questions
+# Questions
 
 - Read all questions 
 - Read all user questions
@@ -16,7 +16,7 @@
 - Delete a question
 
 
-# Answers/comments on answers
+# Answers
 
 - Read all user answers or comments on answers.
 - Create an answer to a question
