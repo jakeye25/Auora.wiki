@@ -68,3 +68,90 @@
 | followerId  | integer   | not null                  |
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
+
+
+# Backend Routes
+
+## Users
+
+`GET /api/users/`
+
+- Returns the information for all users
+
+`GET /api/users/:id`
+
+- Returns the information for one user
+
+## Sessions
+
+`GET /api/auth/`
+
+- Returns the information for the logged in user
+
+`POST /api/auth/signup`
+
+- Signs a new user up
+
+`POST /api/auth/login`
+
+- Logs in a user
+
+`DELETE /api/auth/`
+
+Logs out a user
+
+## Questions
+
+`GET /api/questions/`
+
+- Returns the information for all questions
+
+`POST /api/questions/new`
+
+- Creates a new question
+
+`GET /api/questions/:id`
+
+- Returns the information for one question
+
+`GET /api/questions/current`
+
+- Returns the information for user's questions
+
+`PUT /api/questions/:id`
+
+- Updates the information for one question
+
+`DELETE /api/questions/:id`
+
+- Deletes a question
+
+## Answers
+
+`GET /api/answers/`
+
+- Returns the information for all answers
+
+`POST /api/answers/new`
+
+- Creates a new answer
+
+`GET /api/answers/:id`
+
+- Returns the information for one character
+
+`GET /api/answers/current`
+
+- Returns the information for user's answers
+
+`PUT /api/answers/:id`
+
+- Edits the information for one answer
+
+`DELETE /api/answers/:id`
+
+- Deletes an answer
+
+
+
+
